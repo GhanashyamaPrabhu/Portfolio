@@ -1,0 +1,25 @@
+/* Hero entrance animations */
+.hero-greeting  { animation: fadeUp 0.6s cubic-bezier(0.22,1,0.36,1) 0.1s both; }
+.hero-name      { animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.22s both; }
+.hero-title     { animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.36s both; }
+.hero-desc      { animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.5s both; }
+.hero-cta       { animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.62s both; }
+.hero-socials   { animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.74s both; }
+.hero-visual    { animation: fadeIn 1.2s ease 0.4s both; }
+
+/* Floating circuit animation */
+.hero-circuit   { animation: float 6s ease-in-out infinite; }
+
+/* Btn glow pulse */
+.btn-primary    { animation: pulse-glow 3s ease-in-out 1.5s infinite; }
+
+/* Animated gradient hero name */
+.hero-name {
+  background: linear-gradient(135deg, #e2e8f0, #00d4ff, #7c3aed, #e2e8f0);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.22s both,
+             gradientShift 6s ease infinite 0.22s;
+}
